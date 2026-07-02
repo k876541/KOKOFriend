@@ -1,0 +1,608 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		100000000000000000000001 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000001 /* AppDelegate.swift */; };
+		100000000000000000000002 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000002 /* SceneDelegate.swift */; };
+		100000000000000000000003 /* APIResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000003 /* APIResponse.swift */; };
+		100000000000000000000004 /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000004 /* User.swift */; };
+		100000000000000000000005 /* Friend.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000005 /* Friend.swift */; };
+		100000000000000000000006 /* FriendScenario.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000006 /* FriendScenario.swift */; };
+		100000000000000000000007 /* RemoteFriendDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000007 /* RemoteFriendDataSource.swift */; };
+		100000000000000000000008 /* FriendViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000008 /* FriendViewModel.swift */; };
+		100000000000000000000009 /* UIColor+KOKO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000009 /* UIColor+KOKO.swift */; };
+		10000000000000000000000A /* ScenarioSelectionViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000000A /* ScenarioSelectionViewController.swift */; };
+		10000000000000000000000B /* FriendViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000000B /* FriendViewController.swift */; };
+		10000000000000000000000C /* FriendProfileHeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000000C /* FriendProfileHeaderView.swift */; };
+		10000000000000000000000D /* FriendSearchHeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000000D /* FriendSearchHeaderView.swift */; };
+		10000000000000000000000E /* InvitationCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000000E /* InvitationCardView.swift */; };
+		10000000000000000000000F /* EmptyFriendView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20000000000000000000000F /* EmptyFriendView.swift */; };
+		100000000000000000000010 /* FriendCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000010 /* FriendCell.swift */; };
+		100000000000000000000011 /* BottomNavigationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000011 /* BottomNavigationView.swift */; };
+		100000000000000000000017 /* InvitationListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000018 /* InvitationListView.swift */; };
+		100000000000000000000018 /* SnapKit in Frameworks */ = {isa = PBXBuildFile; productRef = 800000000000000000000001 /* SnapKit */; };
+		100000000000000000000019 /* FriendViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000019 /* FriendViewModelTests.swift */; };
+		D4C849E02FF502E100F666FA /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D4C849DF2FF502E100F666FA /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A00000000000000000000000 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 600000000000000000000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 400000000000000000000000;
+			remoteInfo = KOKOFriend;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		200000000000000000000000 /* KOKOFriend.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = KOKOFriend.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		200000000000000000000001 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		200000000000000000000002 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		200000000000000000000003 /* APIResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIResponse.swift; sourceTree = "<group>"; };
+		200000000000000000000004 /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = User.swift; sourceTree = "<group>"; };
+		200000000000000000000005 /* Friend.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Friend.swift; sourceTree = "<group>"; };
+		200000000000000000000006 /* FriendScenario.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FriendScenario.swift; sourceTree = "<group>"; };
+		200000000000000000000007 /* RemoteFriendDataSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteFriendDataSource.swift; sourceTree = "<group>"; };
+		200000000000000000000008 /* FriendViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FriendViewModel.swift; sourceTree = "<group>"; };
+		200000000000000000000009 /* UIColor+KOKO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIColor+KOKO.swift"; sourceTree = "<group>"; };
+		20000000000000000000000A /* ScenarioSelectionViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScenarioSelectionViewController.swift; sourceTree = "<group>"; };
+		20000000000000000000000B /* FriendViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FriendViewController.swift; sourceTree = "<group>"; };
+		20000000000000000000000C /* FriendProfileHeaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FriendProfileHeaderView.swift; sourceTree = "<group>"; };
+		20000000000000000000000D /* FriendSearchHeaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FriendSearchHeaderView.swift; sourceTree = "<group>"; };
+		20000000000000000000000E /* InvitationCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InvitationCardView.swift; sourceTree = "<group>"; };
+		20000000000000000000000F /* EmptyFriendView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmptyFriendView.swift; sourceTree = "<group>"; };
+		200000000000000000000010 /* FriendCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FriendCell.swift; sourceTree = "<group>"; };
+		200000000000000000000011 /* BottomNavigationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BottomNavigationView.swift; sourceTree = "<group>"; };
+		200000000000000000000017 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		200000000000000000000018 /* InvitationListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InvitationListView.swift; sourceTree = "<group>"; };
+		200000000000000000000019 /* FriendViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FriendViewModelTests.swift; sourceTree = "<group>"; };
+		20000000000000000000001A /* KOKOFriendTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = KOKOFriendTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D4C849DF2FF502E100F666FA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		500000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				100000000000000000000018 /* SnapKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		500000000000000000000004 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		300000000000000000000000 = {
+			isa = PBXGroup;
+			children = (
+				300000000000000000000001 /* KOKOFriend */,
+				30000000000000000000000A /* KOKOFriendTests */,
+				300000000000000000000009 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		300000000000000000000001 /* KOKOFriend */ = {
+			isa = PBXGroup;
+			children = (
+				300000000000000000000002 /* App */,
+				300000000000000000000003 /* Models */,
+				300000000000000000000004 /* Data */,
+				300000000000000000000005 /* ViewModels */,
+				300000000000000000000006 /* ViewControllers */,
+				300000000000000000000007 /* Views */,
+				300000000000000000000008 /* Resources */,
+				200000000000000000000017 /* Info.plist */,
+			);
+			path = KOKOFriend;
+			sourceTree = "<group>";
+		};
+		300000000000000000000002 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				200000000000000000000001 /* AppDelegate.swift */,
+				200000000000000000000002 /* SceneDelegate.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		300000000000000000000003 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				200000000000000000000003 /* APIResponse.swift */,
+				200000000000000000000004 /* User.swift */,
+				200000000000000000000005 /* Friend.swift */,
+				200000000000000000000006 /* FriendScenario.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		300000000000000000000004 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				200000000000000000000007 /* RemoteFriendDataSource.swift */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		300000000000000000000005 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				200000000000000000000008 /* FriendViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		300000000000000000000006 /* ViewControllers */ = {
+			isa = PBXGroup;
+			children = (
+				20000000000000000000000A /* ScenarioSelectionViewController.swift */,
+				20000000000000000000000B /* FriendViewController.swift */,
+			);
+			path = ViewControllers;
+			sourceTree = "<group>";
+		};
+		300000000000000000000007 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				200000000000000000000009 /* UIColor+KOKO.swift */,
+				20000000000000000000000C /* FriendProfileHeaderView.swift */,
+				20000000000000000000000D /* FriendSearchHeaderView.swift */,
+				20000000000000000000000E /* InvitationCardView.swift */,
+				200000000000000000000018 /* InvitationListView.swift */,
+				20000000000000000000000F /* EmptyFriendView.swift */,
+				200000000000000000000010 /* FriendCell.swift */,
+				200000000000000000000011 /* BottomNavigationView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		300000000000000000000008 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				D4C849DF2FF502E100F666FA /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		300000000000000000000009 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				200000000000000000000000 /* KOKOFriend.app */,
+				20000000000000000000001A /* KOKOFriendTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		30000000000000000000000A /* KOKOFriendTests */ = {
+			isa = PBXGroup;
+			children = (
+				200000000000000000000019 /* FriendViewModelTests.swift */,
+			);
+			path = KOKOFriendTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		400000000000000000000000 /* KOKOFriend */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 900000000000000000000003 /* Build configuration list for PBXNativeTarget "KOKOFriend" */;
+			buildPhases = (
+				500000000000000000000000 /* Sources */,
+				500000000000000000000001 /* Frameworks */,
+				500000000000000000000002 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = KOKOFriend;
+			packageProductDependencies = (
+				800000000000000000000001 /* SnapKit */,
+			);
+			productName = KOKOFriend;
+			productReference = 200000000000000000000000 /* KOKOFriend.app */;
+			productType = "com.apple.product-type.application";
+		};
+		400000000000000000000001 /* KOKOFriendTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 900000000000000000000004 /* Build configuration list for PBXNativeTarget "KOKOFriendTests" */;
+			buildPhases = (
+				500000000000000000000003 /* Sources */,
+				500000000000000000000004 /* Frameworks */,
+				500000000000000000000005 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A00000000000000000000001 /* PBXTargetDependency */,
+			);
+			name = KOKOFriendTests;
+			packageProductDependencies = (
+			);
+			productName = KOKOFriendTests;
+			productReference = 20000000000000000000001A /* KOKOFriendTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		600000000000000000000000 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2650;
+				LastUpgradeCheck = 2650;
+				TargetAttributes = {
+					400000000000000000000000 = {
+						CreatedOnToolsVersion = 26.5;
+					};
+					400000000000000000000001 = {
+						CreatedOnToolsVersion = 26.5;
+						TestTargetID = 400000000000000000000000;
+					};
+				};
+			};
+			buildConfigurationList = 900000000000000000000000 /* Build configuration list for PBXProject "KOKOFriend" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 300000000000000000000000;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				800000000000000000000000 /* XCRemoteSwiftPackageReference "SnapKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 300000000000000000000009 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				400000000000000000000000 /* KOKOFriend */,
+				400000000000000000000001 /* KOKOFriendTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		500000000000000000000002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D4C849E02FF502E100F666FA /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		500000000000000000000005 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		500000000000000000000000 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				100000000000000000000001 /* AppDelegate.swift in Sources */,
+				100000000000000000000002 /* SceneDelegate.swift in Sources */,
+				100000000000000000000003 /* APIResponse.swift in Sources */,
+				100000000000000000000004 /* User.swift in Sources */,
+				100000000000000000000005 /* Friend.swift in Sources */,
+				100000000000000000000006 /* FriendScenario.swift in Sources */,
+				100000000000000000000007 /* RemoteFriendDataSource.swift in Sources */,
+				100000000000000000000008 /* FriendViewModel.swift in Sources */,
+				100000000000000000000009 /* UIColor+KOKO.swift in Sources */,
+				10000000000000000000000A /* ScenarioSelectionViewController.swift in Sources */,
+				10000000000000000000000B /* FriendViewController.swift in Sources */,
+				10000000000000000000000C /* FriendProfileHeaderView.swift in Sources */,
+				10000000000000000000000D /* FriendSearchHeaderView.swift in Sources */,
+				10000000000000000000000E /* InvitationCardView.swift in Sources */,
+				100000000000000000000017 /* InvitationListView.swift in Sources */,
+				10000000000000000000000F /* EmptyFriendView.swift in Sources */,
+				100000000000000000000010 /* FriendCell.swift in Sources */,
+				100000000000000000000011 /* BottomNavigationView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		500000000000000000000003 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				100000000000000000000019 /* FriendViewModelTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A00000000000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 400000000000000000000000 /* KOKOFriend */;
+			targetProxy = A00000000000000000000000 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		800000000000000000000000 /* XCRemoteSwiftPackageReference "SnapKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SnapKit/SnapKit.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.7.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		800000000000000000000001 /* SnapKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 800000000000000000000000 /* XCRemoteSwiftPackageReference "SnapKit" */;
+			productName = SnapKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+
+/* Begin XCBuildConfiguration section */
+		700000000000000000000000 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		700000000000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		700000000000000000000002 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = L4F43KC7RQ;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = KOKOFriend/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "KOKO Friend";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ryanchang.KOKOFriend;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		700000000000000000000003 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = L4F43KC7RQ;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = KOKOFriend/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "KOKO Friend";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ryanchang.KOKOFriend;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		700000000000000000000004 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = L4F43KC7RQ;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = KOKOFriendTests;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ryanchang.KOKOFriendTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/KOKOFriend.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/KOKOFriend";
+			};
+			name = Debug;
+		};
+		700000000000000000000005 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = L4F43KC7RQ;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = KOKOFriendTests;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ryanchang.KOKOFriendTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/KOKOFriend.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/KOKOFriend";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		900000000000000000000000 /* Build configuration list for PBXProject "KOKOFriend" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				700000000000000000000000 /* Debug */,
+				700000000000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		900000000000000000000003 /* Build configuration list for PBXNativeTarget "KOKOFriend" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				700000000000000000000002 /* Debug */,
+				700000000000000000000003 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		900000000000000000000004 /* Build configuration list for PBXNativeTarget "KOKOFriendTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				700000000000000000000004 /* Debug */,
+				700000000000000000000005 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 600000000000000000000000 /* Project object */;
+}
